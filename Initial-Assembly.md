@@ -26,7 +26,7 @@
    3. Foam strips are not pre-cut, will need to cut to length. Better slightly long and have to re-cut, then far too short.
    4. 2 strips on each side of the center pillar, and 1 strip on the outer sides of the left/right pillars.
    5. **TIP:** Take off only a short (1-3 inches) of the backing, get the end of the foam positioned and stuck, and then as you peel off the backing use your other hand to guide the foam down the pillar and get the strip centered, then run your finger along the foam to ensure it's stuck down well.
-   6: **NOTE:** Ensure you don't tighten down the bolts too much and start to bend/deflect/deform the plexi sheet. Should be firm, but not deformed. 
+   6. **NOTE:** Ensure you don't tighten down the bolts too much and start to bend/deflect/deform the plexi sheet. Should be firm, but not deformed. 
 5. 3.6: Cable Management
    1. I found it was easier to just start to get the zip ties started, and then leave loose loops to get the main wiring harnesses held somewhat in place, and then run the individual smaller wires to where they should go, and then secure those and then the main wiring harnesses.
    2. The wire for the Z-axis motor(Image E, #6) goes around the back of the motor through a hole in the plate assembly. 
