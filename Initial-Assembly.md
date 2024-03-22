@@ -59,7 +59,7 @@
 
 ## General Advice
 1. Regardless of whether you are going to connect via SSH to setup the WiFi via the LAN/ethernet port, or you are able to do so via the touch front touch screen, I **HIGHLY** recommend you connect via SSH to change the password. See the SSH instructions **INSERT LINK HERE LATER**.
-2. Unfortunately the firmware it comes with has problems with a WiFi password that contains spaces. See **INSERT LINK HERE LATER** to set this up via SSH separately.
+2. Unfortunately the firmware it comes with has problems with a WiFi password that contains spaces. See [Setting up WiFi over SSH](https://github.com/Drizzt321/MarathonIdexInfo/wiki/Setting-up-WiFi-over-SSH) to set this up via SSH separately.
 
 ## Specific Notes and Advice
 1. 4.4: Home, Z-Tilt, Probe (Z) Offset 
